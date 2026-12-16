@@ -6,3 +6,4 @@ source "https://rubygems.org"
 gemspec
 
 gem "simplecov", require: false, group: :test
+gem "simplecov-lcov", require: false, group: :test
